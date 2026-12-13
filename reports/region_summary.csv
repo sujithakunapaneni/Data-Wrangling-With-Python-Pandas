@@ -1,0 +1,5 @@
+region,total_orders,total_quantity,total_revenue
+South,5,12,1290.0
+West,2,3,890.0
+North,2,7,240.0
+East,2,3,75.0

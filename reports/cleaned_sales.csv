@@ -1,0 +1,12 @@
+order_id,customer_id,product,quantity,unit_price,region,order_date,revenue,customer_name,city,region_customer
+O1001,C001,Notebook,2,45.0,South,2026-01-03,90.0,Asha,Hyderabad,South
+O1002,C002,Pen Pack,3,30.0,South,2026-01-04,90.0,Ravi,Vijayawada,South
+O1003,C003,Backpack,1,650.0,West,2026-01-05,650.0,Meena,Pune,West
+O1004,C001,File Folder,4,25.0,South,2026-01-06,100.0,Asha,Hyderabad,South
+O1005,C004,Notebook,0,45.0,East,2026-01-07,0.0,Arjun,Kolkata,East
+O1006,C005,Desk Organizer,2,180.0,South,2026-01-08,360.0,Kiran,Chennai,South
+O1007,C002,Pen Pack,5,30.0,North,2026-01-09,150.0,Ravi,Vijayawada,South
+O1008,C006,Water Bottle,2,120.0,West,2026-01-10,240.0,Divya,Mumbai,West
+O1009,C007,Backpack,1,650.0,South,2026-01-11,650.0,Suresh,Hyderabad,South
+O1010,C008,File Folder,3,25.0,East,2026-01-12,75.0,Neha,Kolkata,East
+O1011,C009,Notebook,2,45.0,North,2026-01-13,90.0,Manoj,Delhi,North
