@@ -1,0 +1,10 @@
+customer_id,customer_name,city,region
+C001,Asha,Hyderabad,South
+C002,Ravi,Vijayawada,South
+C003,Meena,Pune,West
+C004,Arjun,Kolkata,East
+C005,Kiran,Chennai,South
+C006,Divya,Mumbai,West
+C007,Suresh,Hyderabad,South
+C008,Neha,Kolkata,East
+C009,Manoj,Delhi,North
